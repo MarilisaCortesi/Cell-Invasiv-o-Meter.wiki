@@ -1,7 +1,7 @@
 # Welcome to the Cell-Invasiv-o-Meter wiki!
 
 ## Aim
-This matlab function that allows to analyze scratch wound healing assay images. A scratch wound healing assay (http://www.nature.com/nprot/journal/v2/n2/full/nprot.2007.30.html) is a simple *in-vitro* test that evaluates the invasive capabilities of an eukaryotic cell culture.
+This is a matlab function that allows to analyze scratch wound healing assay images. A scratch wound healing assay (http://www.nature.com/nprot/journal/v2/n2/full/nprot.2007.30.html) is a simple *in-vitro* test that evaluates the invasive capabilities of an eukaryotic cell culture.
 
 It consists in creating a "wound" in a confluent cell culture using a pipette tip and then monitoring over time the cell's growth through bright field microscopy. The area reduction over time is a measure of how invasive is the corresponding cell culture. 
 
@@ -19,4 +19,4 @@ Where *folderImages* is a string representing the path of the folder in which th
 The workspace containing the results of the elaboration is automatically saved as a *.mat* file, a dialog window will automatically appear allowing the user to set the file's name and its destination. The mean area of the wound (average of the technical replicates) and the corresponding standard deviation are even printed in the command window.
 
 ![test](https://github.com/MarilisaCortesi/Cell-Invasiv-o-Meter/blob/3afc7c9c6c97dd67862f6babd4764d7aa4811316/example.jpg)
-In this image is showed the functioning of Cell-Invasiv-o-Meter, in the upper row there are the raw image (on the left) and the corresponding local entropy image (on the right). While in the lower row are reported the histogram of the entropy image and the final result in which the wound area is identified in red.
+In this image is summarized the functioning of Cell-Invasiv-o-Meter, in the upper row there are the raw image (on the left) and the corresponding local entropy image (on the right). While in the lower row are reported the histogram of the entropy image and the final result in which the wound area is identified in red.
