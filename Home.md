@@ -8,6 +8,10 @@ It consists in creating a "wound" in a confluent cell culture using a pipette ti
 ## Method
 Cell-Invasiv-o-Meter is a matlab function that identifies, segments and computes the area of the wound (in pixels). The empty region is recognized by computing the local entropy image, that is then segmented with the Otsu method.  
 
+## Requirements:
+- MATLAB and Image Processing Toolbox, The MathWorks, Inc., Natick, Massachusetts, United States.
+- imoverlay (http://www.mathworks.com/matlabcentral/fileexchange/42904-imoverlay)
+
 ## Syntax
 - [file, path]= CellInvasivOMeter(folderImages)
 - [file, path]= CellInvasivOMeter(folderImages, kernelDim)
