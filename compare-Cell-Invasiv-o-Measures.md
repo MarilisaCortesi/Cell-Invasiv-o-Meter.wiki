@@ -17,3 +17,4 @@ It then computes the percentual area change (normalized to the control at the fi
 [areaDecrease,invasivity]=compareCellInvasivOMeasures('~/Documents/experimentFolder/','CNT',[COND1;COND2;...],[TP1;TP2;...])
 
 ##Results:
+https://github.com/MarilisaCortesi/Cell-Invasiv-o-Meter/blob/master/Histogram.jpg
