@@ -17,4 +17,8 @@ It then computes the percentual area change (normalized to the control at the fi
 [areaDecrease,invasivity]=compareCellInvasivOMeasures('~/Documents/experimentFolder/','CNT',[COND1;COND2;...],[TP1;TP2;...])
 
 ##Results:
-https://github.com/MarilisaCortesi/Cell-Invasiv-o-Meter/blob/master/Histogram.jpg
+This function returns the area decrease (normalized to the control at the first time point) both in graphical (image below) and numerical form.
+![test2](https://github.com/MarilisaCortesi/Cell-Invasiv-o-Meter/blob/master/Histogram.jpg)
+The data are represented with a bar plot grouped according to the condition to which they refer and in crescent time order. The numerical output is a matrix in which each line represents a condition (where the first one is the control and the others are ordered as in the input vector), and each column represents a time point, with the exception of the first one (there is no area change at the initial time point).
+
+The second output is given just in numerical form and represents the invasivity of the population as the average area change between two consecutive time points compared to the control. 
